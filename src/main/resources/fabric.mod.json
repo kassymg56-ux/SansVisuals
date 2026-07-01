@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "sansvisuals",
+	"version": "${version}",
+	"name": "SansVisuals",
+	"description": "SansVisuals BY Wsefsde",
+	"authors": [
+		"SansVisuals Team"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sansvisuals/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fun.exort.SansVisuals"
+		]
+	},
+	"mixins": [
+		"sansvisuals.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {}
+}

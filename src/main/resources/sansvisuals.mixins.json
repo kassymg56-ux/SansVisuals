@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "fun.exort.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "ClientPlayerEntityMixin",
+    "EntityMixin",
+    "ExampleMixin",
+    "InGameOverlayRendererMixin",
+    "KeyboardMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
